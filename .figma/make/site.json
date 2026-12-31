@@ -1,1 +1,10 @@
-{}
+{
+  "description": "A simple app for Mr. to manage tasks and stay organized with an easy-to-use workspace.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
